@@ -1,0 +1,91 @@
+recipe_id,recipe_name,meal_type,diet,calories,ingredients,prep_minutes,cuisine
+V001,Vegetable Poha,Breakfast,Veg,280,poha:60:g;onion:30:g;potato:40:g;peas:25:g;peanuts:10:g;oil:5:ml,20,Indian
+V002,Idli with Sambar,Breakfast,Veg,320,idli_rice:70:g;urad_dal:20:g;toor_dal:25:g;tomato:40:g;carrot:30:g;oil:5:ml,25,Indian
+V003,Rava Upma,Breakfast,Veg,300,semolina:65:g;onion:30:g;carrot:25:g;peas:20:g;cashews:8:g;oil:5:ml,20,Indian
+V004,Paneer Vegetable Sandwich,Breakfast,Veg,360,whole_wheat_bread:2:slice;paneer:50:g;tomato:30:g;cucumber:30:g;butter:5:g,15,Indian
+V005,Masala Dosa,Breakfast,Veg,390,dosa_batter:150:g;potato:70:g;onion:25:g;mustard_seeds:2:g;oil:8:ml,25,Indian
+V006,Vegetable Oats Porridge,Breakfast,Veg,290,rolled_oats:50:g;milk:150:ml;carrot:25:g;peas:20:g;onion:15:g,15,Indian
+V007,Tomato Cheese Toast,Breakfast,Veg,310,whole_wheat_bread:2:slice;tomato:50:g;cheese:25:g;olive_oil:3:ml;oregano:1:g,12,Italian
+V008,Banana Yogurt Bowl,Breakfast,Veg,270,yogurt:150:g;banana:1:piece;rolled_oats:20:g;almonds:8:g;honey:5:g,5,International
+V009,Vegetable Besan Chilla,Breakfast,Veg,295,besan:60:g;onion:20:g;tomato:25:g;spinach:20:g;oil:5:ml;curd:40:g,18,Indian
+V010,Mushroom Omelette-style Tofu Toast,Breakfast,Veg,330,whole_wheat_bread:2:slice;tofu:60:g;mushroom:40:g;capsicum:25:g;oil:4:ml,15,International
+N001,Egg Vegetable Scramble,Breakfast,Non-veg,310,egg:2:piece;onion:20:g;tomato:30:g;spinach:20:g;whole_wheat_bread:1:slice;oil:4:ml,12,International
+N002,Chicken Breakfast Wrap,Breakfast,Non-veg,380,whole_wheat_tortilla:1:piece;chicken_breast:70:g;lettuce:20:g;tomato:25:g;yogurt:15:g,18,Mexican
+N003,Masala Egg Dosa,Breakfast,Non-veg,370,dosa_batter:130:g;egg:1:piece;onion:20:g;tomato:20:g;oil:5:ml,18,Indian
+N004,Tuna Toast,Breakfast,Non-veg,340,whole_wheat_bread:2:slice;tuna:70:g;yogurt:15:g;onion:10:g;lemon:10:g,10,International
+N005,Chicken Oats Bowl,Breakfast,Non-veg,355,rolled_oats:45:g;milk:100:ml;chicken_breast:60:g;peas:20:g;pepper:1:g,20,International
+N006,Boiled Eggs and Fruit,Breakfast,Non-veg,260,egg:2:piece;apple:1:piece;whole_wheat_bread:1:slice,10,International
+N007,Prawn Savory Pancake,Breakfast,Non-veg,345,rice_flour:50:g;prawn:60:g;spring_onion:15:g;egg:1:piece;oil:5:ml,18,Asian
+N008,Chicken Keema Toast,Breakfast,Non-veg,390,whole_wheat_bread:2:slice;chicken_minced:70:g;onion:20:g;tomato:20:g;oil:5:ml,20,Indian
+N009,Spinach Egg Muffins,Breakfast,Non-veg,285,egg:2:piece;spinach:30:g;cheese:15:g;milk:20:ml;tomato:20:g,22,International
+N010,Fish Cutlet Sandwich,Breakfast,Non-veg,375,whole_wheat_bread:2:slice;white_fish:65:g;potato:35:g;onion:15:g;breadcrumbs:10:g;oil:5:ml,25,Indian
+A001,Peanut Banana Oats,Breakfast,Vegan,300,rolled_oats:50:g;soy_milk:150:ml;banana:1:piece;peanut_butter:10:g;chia_seeds:5:g,7,International
+A002,Vegan Idli and Sambar,Breakfast,Vegan,315,idli_rice:65:g;urad_dal:18:g;toor_dal:22:g;tomato:35:g;carrot:25:g;oil:4:ml,25,Indian
+A003,Tofu Bhurji Toast,Breakfast,Vegan,325,tofu:90:g;whole_wheat_bread:2:slice;onion:20:g;tomato:25:g;turmeric:1:g;oil:4:ml,15,Indian
+A004,Coconut Chia Pudding,Breakfast,Vegan,290,chia_seeds:25:g;coconut_milk:120:ml;mango:70:g;maple_syrup:5:ml,5,International
+A005,Vegan Vegetable Upma,Breakfast,Vegan,295,semolina:60:g;onion:25:g;carrot:25:g;peas:20:g;oil:5:ml;cashews:5:g,20,Indian
+A006,Avocado Chickpea Toast,Breakfast,Vegan,350,whole_wheat_bread:2:slice;avocado:50:g;chickpeas:40:g;lemon:5:ml;tomato:20:g,10,International
+A007,Besan Spinach Pancakes,Breakfast,Vegan,280,besan:55:g;spinach:30:g;onion:15:g;tomato:20:g;oil:4:ml,15,Indian
+A008,Vegan Berry Smoothie Bowl,Breakfast,Vegan,275,soy_yogurt:120:g;berries:70:g;banana:0.5:piece;rolled_oats:20:g;flaxseed:5:g,5,International
+A009,Savory Millet Porridge,Breakfast,Vegan,305,foxtail_millet:55:g;carrot:25:g;beans:20:g;peas:20:g;oil:4:ml,22,Indian
+A010,Mushroom Tofu Breakfast Tacos,Breakfast,Vegan,340,corn_tortilla:2:piece;tofu:60:g;mushroom:40:g;onion:15:g;salsa:25:g,15,Mexican
+V011,Paneer Brown Rice Bowl,Lunch,Veg,520,brown_rice:75:g;paneer:90:g;broccoli:50:g;carrot:30:g;yogurt:30:g,30,Indian
+V012,Chickpea Spinach Curry with Rice,Lunch,Veg,480,chickpeas:80:g;spinach:40:g;tomato:50:g;onion:25:g;rice:65:g;oil:5:ml,30,Indian
+V013,Vegetable Pulao with Raita,Lunch,Veg,500,basmati_rice:80:g;carrot:30:g;beans:25:g;peas:25:g;yogurt:60:g;oil:5:ml,25,Indian
+V014,Rajma Rice,Lunch,Veg,530,kidney_beans:85:g;rice:70:g;tomato:45:g;onion:25:g;ginger:5:g;oil:5:ml,35,Indian
+V015,Creamy Mushroom Pasta,Lunch,Veg,560,pasta:85:g;mushroom:70:g;milk:80:ml;cheese:20:g;garlic:5:g;olive_oil:5:ml,25,Italian
+V016,Vegetable Burrito Bowl,Lunch,Veg,510,rice:65:g;black_beans:60:g;corn:35:g;tomato:30:g;avocado:35:g;cheese:15:g,25,Mexican
+V017,Lemon Rice with Peanuts,Lunch,Veg,450,rice:85:g;peanuts:15:g;lemon:10:ml;mustard_seeds:2:g;curry_leaves:2:g;oil:5:ml,18,Indian
+V018,Tofu Vegetable Stir Fry,Lunch,Veg,470,tofu:100:g;broccoli:50:g;capsicum:35:g;carrot:30:g;soy_sauce:10:ml;rice:55:g,20,Asian
+V019,Vegetable Quinoa Salad,Lunch,Veg,430,quinoa:70:g;cucumber:40:g;tomato:40:g;chickpeas:40:g;olive_oil:5:ml;lemon:10:ml,15,International
+V020,Palak Paneer with Roti,Lunch,Veg,540,paneer:85:g;spinach:80:g;whole_wheat_flour:60:g;tomato:30:g;cream:10:ml;oil:5:ml,30,Indian
+N011,Grilled Chicken Rice Bowl,Lunch,Non-veg,550,chicken_breast:130:g;brown_rice:75:g;broccoli:50:g;carrot:30:g;olive_oil:5:ml,25,International
+N012,Fish Curry with Rice,Lunch,Non-veg,520,white_fish:120:g;rice:75:g;tomato:50:g;onion:25:g;coconut_milk:30:ml;oil:5:ml,30,Indian
+N013,Chicken Vegetable Biryani,Lunch,Non-veg,610,basmati_rice:85:g;chicken_breast:120:g;onion:30:g;yogurt:25:g;mint:5:g;oil:7:ml,40,Indian
+N014,Egg Fried Rice,Lunch,Non-veg,490,rice:80:g;egg:1:piece;carrot:25:g;peas:20:g;spring_onion:15:g;soy_sauce:8:ml;oil:5:ml,20,Asian
+N015,Tuna Pasta Salad,Lunch,Non-veg,500,pasta:75:g;tuna:90:g;cucumber:35:g;tomato:35:g;yogurt:20:g;lemon:5:ml,18,Italian
+N016,Chicken Fajita Bowl,Lunch,Non-veg,560,chicken_breast:120:g;rice:65:g;capsicum:40:g;onion:25:g;black_beans:35:g;olive_oil:5:ml,25,Mexican
+N017,Prawn Coconut Rice,Lunch,Non-veg,570,prawn:120:g;rice:75:g;coconut_milk:45:ml;peas:20:g;ginger:5:g;oil:5:ml,25,Asian
+N018,Turkey Whole Wheat Wrap,Lunch,Non-veg,480,whole_wheat_tortilla:1:piece;turkey:100:g;lettuce:25:g;tomato:30:g;yogurt:15:g,12,International
+N019,Chicken Keema Peas,Lunch,Non-veg,540,chicken_minced:120:g;peas:35:g;tomato:40:g;onion:25:g;whole_wheat_flour:45:g;oil:5:ml,30,Indian
+N020,Baked Fish and Sweet Potato,Lunch,Non-veg,510,white_fish:130:g;sweet_potato:120:g;broccoli:45:g;lemon:10:ml;olive_oil:5:ml,30,International
+A011,Vegan Lentil Rice Bowl,Lunch,Vegan,490,red_lentils:75:g;rice:65:g;tomato:40:g;spinach:35:g;onion:20:g;oil:4:ml,28,Indian
+A012,Chickpea Quinoa Salad,Lunch,Vegan,450,chickpeas:75:g;quinoa:65:g;cucumber:40:g;tomato:35:g;lemon:10:ml;olive_oil:5:ml,15,International
+A013,Vegan Rajma Rice,Lunch,Vegan,510,kidney_beans:80:g;rice:70:g;tomato:40:g;onion:20:g;ginger:5:g;oil:4:ml,35,Indian
+A014,Tofu Peanut Noodles,Lunch,Vegan,530,rice_noodles:75:g;tofu:90:g;peanuts:12:g;carrot:30:g;soy_sauce:10:ml;lime:5:ml,20,Asian
+A015,Vegan Burrito Bowl,Lunch,Vegan,500,rice:65:g;black_beans:65:g;corn:35:g;tomato:30:g;avocado:35:g;salsa:20:g,20,Mexican
+A016,Roasted Vegetable Couscous,Lunch,Vegan,460,couscous:75:g;zucchini:40:g;capsicum:35:g;chickpeas:45:g;olive_oil:5:ml;lemon:8:ml,25,Mediterranean
+A017,Vegan Sambar Millet,Lunch,Vegan,475,foxtail_millet:70:g;toor_dal:35:g;drumstick:30:g;tomato:35:g;onion:20:g;oil:4:ml,30,Indian
+A018,Mushroom Pea Rice,Lunch,Vegan,440,rice:70:g;mushroom:55:g;peas:35:g;spring_onion:15:g;soy_sauce:8:ml;oil:4:ml,18,Asian
+A019,Sweet Potato Black Bean Salad,Lunch,Vegan,430,sweet_potato:100:g;black_beans:65:g;lettuce:25:g;tomato:30:g;lime:8:ml;olive_oil:4:ml,25,Mexican
+A020,Vegan Vegetable Pasta,Lunch,Vegan,495,pasta:75:g;tomato:55:g;zucchini:35:g;spinach:25:g;garlic:5:g;olive_oil:5:ml,22,Italian
+V021,Moong Dal Khichdi,Dinner,Veg,390,rice:45:g;moong_dal:45:g;carrot:25:g;peas:20:g;ghee:5:g;curd:40:g,25,Indian
+V022,Paneer Tikka with Salad,Dinner,Veg,420,paneer:100:g;yogurt:25:g;capsicum:35:g;onion:25:g;cucumber:40:g;lemon:5:ml,25,Indian
+V023,Vegetable Clear Soup and Toast,Dinner,Veg,310,carrot:35:g;beans:30:g;cabbage:30:g;onion:20:g;whole_wheat_bread:1:slice;olive_oil:3:ml,18,International
+V024,Spinach Corn Quesadilla,Dinner,Veg,440,whole_wheat_tortilla:1:piece;spinach:35:g;corn:35:g;cheese:35:g;tomato:20:g,15,Mexican
+V025,Chana Masala with Roti,Dinner,Veg,460,chickpeas:75:g;tomato:40:g;onion:25:g;whole_wheat_flour:55:g;oil:5:ml,30,Indian
+V026,Vegetable Hakka Noodles,Dinner,Veg,430,noodles:75:g;cabbage:35:g;carrot:25:g;capsicum:25:g;soy_sauce:10:ml;oil:5:ml,20,Asian
+V027,Tomato Basil Pasta,Dinner,Veg,410,pasta:70:g;tomato:80:g;cheese:20:g;basil:3:g;olive_oil:5:ml;garlic:5:g,20,Italian
+V028,Stuffed Bell Peppers,Dinner,Veg,390,capsicum:1:piece;rice:45:g;paneer:45:g;corn:20:g;tomato:25:g;oil:4:ml,30,International
+V029,Vegetable Lentil Soup,Dinner,Veg,350,red_lentils:55:g;carrot:30:g;celery:15:g;tomato:40:g;onion:20:g;olive_oil:4:ml,25,Mediterranean
+V030,Curd Rice with Cucumber,Dinner,Veg,360,rice:65:g;yogurt:100:g;cucumber:35:g;mustard_seeds:2:g;ginger:3:g;oil:3:ml,15,Indian
+N021,Grilled Fish with Vegetables,Dinner,Non-veg,420,white_fish:130:g;broccoli:45:g;carrot:35:g;lemon:10:ml;olive_oil:5:ml,22,International
+N022,Chicken Vegetable Soup,Dinner,Non-veg,360,chicken_breast:90:g;carrot:30:g;beans:25:g;cabbage:25:g;onion:15:g;stock:200:ml,25,International
+N023,Egg Curry with Roti,Dinner,Non-veg,440,egg:2:piece;tomato:40:g;onion:25:g;whole_wheat_flour:50:g;oil:5:ml,25,Indian
+N024,Chicken Lettuce Wraps,Dinner,Non-veg,390,chicken_minced:100:g;lettuce:50:g;carrot:25:g;spring_onion:15:g;soy_sauce:8:ml,18,Asian
+N025,Prawn Stir Fry,Dinner,Non-veg,410,prawn:110:g;broccoli:40:g;capsicum:30:g;garlic:5:g;soy_sauce:8:ml;rice:45:g,18,Asian
+N026,Chicken Tomato Pasta,Dinner,Non-veg,490,pasta:70:g;chicken_breast:90:g;tomato:50:g;spinach:20:g;olive_oil:5:ml;garlic:4:g,25,Italian
+N027,Baked Salmon and Quinoa,Dinner,Non-veg,520,salmon:110:g;quinoa:55:g;asparagus:40:g;lemon:10:ml;olive_oil:4:ml,25,International
+N028,Turkey Meatball Soup,Dinner,Non-veg,400,turkey:90:g;tomato:40:g;carrot:25:g;celery:15:g;stock:180:ml;rice:25:g,30,Mediterranean
+N029,Chicken Tikka Salad,Dinner,Non-veg,430,chicken_breast:110:g;yogurt:20:g;lettuce:40:g;cucumber:30:g;tomato:25:g;lemon:5:ml,22,Indian
+N030,Fish Tacos,Dinner,Non-veg,450,white_fish:100:g;corn_tortilla:2:piece;cabbage:25:g;tomato:20:g;yogurt:15:g;lime:5:ml,20,Mexican
+A021,Vegan Lentil Vegetable Soup,Dinner,Vegan,330,red_lentils:55:g;carrot:30:g;tomato:40:g;celery:15:g;onion:20:g;olive_oil:4:ml,25,Mediterranean
+A022,Tofu Broccoli Stir Fry,Dinner,Vegan,380,tofu:100:g;broccoli:60:g;carrot:25:g;soy_sauce:10:ml;sesame_oil:4:ml;rice:35:g,18,Asian
+A023,Vegan Chickpea Lettuce Wraps,Dinner,Vegan,350,chickpeas:75:g;lettuce:50:g;tomato:25:g;cucumber:25:g;tahini:10:g;lemon:5:ml,15,International
+A024,Vegan Tomato Pasta,Dinner,Vegan,400,pasta:70:g;tomato:70:g;spinach:25:g;garlic:5:g;olive_oil:5:ml;basil:2:g,20,Italian
+A025,Sweet Potato Lentil Curry,Dinner,Vegan,430,sweet_potato:90:g;red_lentils:50:g;coconut_milk:35:ml;tomato:35:g;onion:20:g;oil:4:ml,28,Indian
+A026,Vegan Vegetable Tacos,Dinner,Vegan,390,corn_tortilla:2:piece;black_beans:50:g;corn:25:g;capsicum:25:g;avocado:25:g;salsa:20:g,18,Mexican
+A027,Mushroom Millet Bowl,Dinner,Vegan,370,foxtail_millet:55:g;mushroom:60:g;spinach:25:g;peas:20:g;soy_sauce:8:ml;oil:4:ml,22,Indian
+A028,Vegan Stuffed Peppers,Dinner,Vegan,385,capsicum:1:piece;quinoa:40:g;black_beans:35:g;corn:20:g;tomato:25:g;olive_oil:4:ml,30,International
+A029,Coconut Vegetable Stew,Dinner,Vegan,410,coconut_milk:90:ml;carrot:30:g;potato:45:g;beans:25:g;peas:20:g;rice:35:g,25,Indian
+A030,Vegan Soba Noodle Bowl,Dinner,Vegan,420,soba_noodles:70:g;tofu:60:g;cabbage:30:g;carrot:25:g;soy_sauce:8:ml;sesame_oil:3:ml,20,Asian
