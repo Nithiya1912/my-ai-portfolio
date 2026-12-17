@@ -23,7 +23,7 @@ Successfully generated a five-point summary while preserving the main ideas of t
 ### Observation
 The AI reduced the length of the original content and presented the important information in a clear and organized format.
 
-## 1. TASK 2: Professional Email Generation
+## 2. TASK 2: Professional Email Generation
 
 
 ### Objective
@@ -65,7 +65,7 @@ Successfully generated a formal and structured permission request email.
 ### Observation
 The AI produced a clear and professional email with the required workshop details and a polite tone.
 
-## 1. TASK 3: Presentation Slide Outline Generation
+## 3. TASK 3: Presentation Slide Outline Generation
 
 
 ### Objective
