@@ -1,24 +1,32 @@
-# Prompt 01: <short title>
+# Prompt 02: <short title>
 
 **Task:** what I wanted the AI to do
 
 ## Weak prompt (before)
 ```
-explain photosynthesis
+Explain Artificial Intelligence.
 ```
 
 ## Improved prompt (after)
 ```
-ROLE:Act as an expert Biology teacher.
-TASK:Explain the process of Photosynthesis in plants.
-CONTEXT:I am a school student learning Biology. I want to understand how plants prepare their own food using sunlight.
-INSTRUCTIONS / CONSTRAINTS:Explain in simple words.
-Include the step-by-step process.
-Explain the role of sunlight, water, carbon dioxide and chlorophyll.
-Include a simple labelled diagram.
-Give one real-life example.
-Avoid difficult scientific terms.
-FORMAT / AUDIENCE / TONE:class 8 student
+ROLE: Act as an expert Computer Science teacher.
+
+TASK: Explain Artificial Intelligence and its applications.
+
+CONTEXT: I am a school student learning about modern technology. I want to understand how AI works and how it is used in everyday life.
+
+INSTRUCTIONS / CONSTRAINTS:
+Explain AI in simple words.
+Describe how Artificial Intelligence works.
+Explain at least five real-world applications.
+Include the advantages and disadvantages.
+Give simple examples from daily life.
+Avoid complex technical terms.
+
+FORMAT / AUDIENCE / TONE:
+Use headings and bullet points.
+Audience: Class 10 student.
+Tone: Simple, friendly and educational.
 ```
 
 ## Scores (1 to 5)
@@ -30,17 +38,14 @@ FORMAT / AUDIENCE / TONE:class 8 student
 | Gemini | after |  5| 4 | 5 | 5 |
 | Claude | before |  4|  4|  3| 3 |
 | Claude | after |5  | 5 |5  |  5|
-| Copilot | before | 3 |  3|  3| 3 |
-| Copilot | after | 4 | 4 | 5 |  4|
+| Copilot | before | 5 |  5|  3| 3 |
+| Copilot | after | 5 | 4 | 5 |  4|
 
 ## Failure observed
-The weak prompt provided only a general explanation.
-The answer was not always suitable for Class 8 students.
+The weak prompt provided only a general definition of AI without explaining its working process or practical applications.
 ## Change made
-Added a specific role.
-Clearly explained the task.
-Added student background.
+Added a teaching role, learning context, specific instructions and real-world examples.
 ## Result after change
 Improved 
 ## Honest conclusion
-A well-structured prompt helps AI tools understand the user's requirements. Adding role, context, instructions and audience improves the relevance, format and clarity of the answers.
+Providing a clear learning objective and specific requirements helps AI tools generate more useful explanations. Structured prompts improve understanding and make technical topics easier for students.
