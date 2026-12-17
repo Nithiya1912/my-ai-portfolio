@@ -10,7 +10,6 @@ Explain water pollution.
 ## Improved prompt (after)
 ```
 ROLE: Act as an environmental science educator.
-
 TASK: Explain the causes, effects and prevention of water pollution.
 CONTEXT: I am a school student preparing for an environmental science assignment. I want to understand how water pollution affects humans, animals and the environment.
 INSTRUCTIONS / CONSTRAINTS:
@@ -37,7 +36,7 @@ Tone: Informative and easy to understand.
 | Claude | before |  4|  4|  3| 3 |
 | Claude | after |5  | 5 |5  |  5|
 | Copilot | before | 5 |  5|  3| 3 |
-| Copilot | after | 6 | 4 | 5 |  4|
+| Copilot | after | 5 | 4 | 5 |  4|
 
 ## Failure observed
 The weak prompt gave a basic explanation but did not cover the causes, consequences or practical solutions in sufficient detail.
