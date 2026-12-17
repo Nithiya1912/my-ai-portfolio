@@ -1,7 +1,5 @@
 # Reflection
 
-# Reflection
-
 ## What AI did well
 - Generated clear and useful responses.
 - Helped with coding, summarization and email writing.
